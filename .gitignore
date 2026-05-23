@@ -1,0 +1,28 @@
+# Keil MDK build output
+Obj/
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+*.bak
+*.dep
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+*.lnp
+*.lst
+*.map
+*.iex
+*.htm
+*.sct
+*.scvd
+*.dbgconf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
